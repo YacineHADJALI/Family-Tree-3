@@ -1,0 +1,6 @@
+{
+  "name": "Family Tree Studio",
+  "description": "An interactive, beautiful desktop-grade family tree designer and genealogy visualizer with custom lineage layouts, search filters, timeline event trackers, profile builder, and data exporting features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
